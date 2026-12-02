@@ -67,12 +67,16 @@
   }
   .brand-grid {
     margin-top: 28px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
   }
+  .brand-grid .brand-card {
+    flex: 0 1 calc((100% - 40px) / 3);
+  }
   @media (max-width: 760px) {
-    .brand-grid { grid-template-columns: 1fr; }
+    .brand-grid .brand-card { flex-basis: 100%; }
   }
   .brand-card {
     display: flex;
